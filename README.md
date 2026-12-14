@@ -1,5 +1,18 @@
 # Teslemetry Local Powerwall
 
+> [!WARNING]
+> **Retired.** This integration is no longer maintained. Use the built-in
+> Teslemetry integration's
+> [local Powerwall control](https://www.home-assistant.io/integrations/teslemetry/#local-powerwall-control)
+> instead.
+>
+> To switch:
+>
+> 1. Delete the **Teslemetry Local Powerwall** entry under **Settings → Devices & Services**, then remove it in HACS and restart Home Assistant.
+> 2. Open the **Teslemetry** integration, select **Add local energy site**, and follow the steps on the [local Powerwall control](https://www.home-assistant.io/integrations/teslemetry/#local-powerwall-control) page.
+>
+> Entity IDs change, so update any automations and dashboards that use this integration's entities.
+
 Custom Home Assistant integration for the original Powerwall V1 hardware that Tesla no longer exposes through the standard Powerwall integration.
 
 Setup is bootstrapped through your existing [Teslemetry](https://teslemetry.com) integration: pick an energy site, complete a one-time local pairing with the gateway, and the integration then polls the gateway directly over the LAN. No cloud round-trips at runtime.
